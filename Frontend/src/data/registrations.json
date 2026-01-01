@@ -1,0 +1,57 @@
+[
+  {
+    "id": "PAN",
+    "name": "Permanent Account Number (PAN)",
+    "description": "Business PAN for tax identity.",
+    "requiredFor": ["ALL"]
+  },
+  {
+    "id": "BANK_ACCOUNT",
+    "name": "Business Bank Account",
+    "description": "Bank account for business transactions.",
+    "requiredFor": ["ALL"]
+  },
+  {
+    "id": "SHOP_ESTABLISHMENT",
+    "name": "Shop & Establishment Registration",
+    "description": "State-level registration for shops & establishments.",
+    "requiredFor": ["SOLE_PROPRIETORSHIP", "PARTNERSHIP"],
+    "trigger": {
+      "intent": "NEW"
+    }
+  },
+  {
+    "id": "GST",
+    "name": "Goods & Services Tax Registration",
+    "description": "GST registration for taxable supplies.",
+    "requiredFor": ["SOLE_PROPRIETORSHIP", "PARTNERSHIP", "PRIVATE_LIMITED"],
+    "trigger": {
+      "nature": ["TRADING", "ONLINE"],
+      "scale": ["SMALL", "MEDIUM"]
+    }
+  },
+  {
+    "id": "PARTNERSHIP_DEED",
+    "name": "Partnership Deed",
+    "description": "Partnership agreement for partner business.",
+    "requiredFor": ["PARTNERSHIP"]
+  },
+  {
+    "id": "LLP_REGISTRATION",
+    "name": "LLP Registration",
+    "description": "Limited Liability Partnership incorporation.",
+    "requiredFor": ["PARTNERSHIP"]
+  },
+  {
+    "id": "COMPANY_INCORPORATION",
+    "name": "Private Limited Company Incorporation",
+    "description": "Company registration with MCA.",
+    "requiredFor": ["PRIVATE_LIMITED"]
+  },
+  {
+    "id": "MSME",
+    "name": "MSME (Udyam) Registration",
+    "description": "Recommended for small business benefits.",
+    "optional": true
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "STARTUP_INDIA",
+    "name": "Startup India Recognition",
+    "description": "Recognition & benefits for startups under DPIIT.",
+    "link": "https://www.startupindia.gov.in/content/sih/en/startup-scheme.html",
+    "eligibility": ["NEW_BUSINESS"]
+  },
+  {
+    "id": "SISFS",
+    "name": "Startup India Seed Fund Scheme",
+    "description": "Seed funding support for early startups.",
+    "link": "https://www.startupindia.gov.in/content/sih/en/startup-scheme.html",
+    "eligibility": ["STARTUP_INDIA"]
+  },
+  {
+    "id": "MSME_CGTMS",
+    "name": "Credit Guarantee Scheme (CGTMSE)",
+    "description": "Collateral-free credit guarantee for MSMEs.",
+    "link": "https://msme.gov.in/sites/default/files/MSME_Schemes_English_0.pdf",
+    "eligibility": ["MSME"]
+  },
+  {
+    "id": "PMEGP",
+    "name": "Prime Minister's Employment Generation Programme (PMEGP)",
+    "description": "Loan support to micro enterprises.",
+    "link": "https://msme.gov.in/pm-egp",
+    "eligibility": ["MSME"]
+  },
+  {
+    "id": "MUDRA_LOAN",
+    "name": "MUDRA Loan Scheme",
+    "description": "Loans for non-corporate small business.",
+    "link": "https://mudra.org.in",
+    "eligibility": ["SMALL_BUSINESS"]
+  },
+  {
+    "id": "STAND_UP_INDIA",
+    "name": "Stand Up India Scheme",
+    "description": "Loans for SC/ST and women entrepreneurs.",
+    "link": "https://www.standupmitra.in",
+    "eligibility": ["SCST_WOMEN"]
+  },
+  {
+    "id": "SEIS",
+    "name": "Service Exports from India Scheme",
+    "description": "Export incentive for service exporters.",
+    "link": "https://indiantradeportal.in",
+    "eligibility": ["EXPORT"]
+  },
+  {
+    "id": "MAS",
+    "name": "Market Access Support (MAS)",
+    "description": "Export support to access new markets.",
+    "link": "https://indiantradeportal.in",
+    "eligibility": ["EXPORT"]
+  }
+]
